@@ -1,0 +1,211 @@
+[INFO] Scanning for projects...
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-help-plugin/3.4.0/maven-help-plugin-3.4.0.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-help-plugin/3.4.0/maven-help-plugin-3.4.0.pom (9.7 kB at 599 B/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-help-plugin/3.4.0/maven-help-plugin-3.4.0.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugins/maven-help-plugin/3.4.0/maven-help-plugin-3.4.0.jar (64 kB at 17 kB/s)
+[INFO] 
+[INFO] ------------< com.evaluation:course-evaluation-system-app >-------------
+[INFO] Building course-evaluation-system-app 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ war ]---------------------------------
+[INFO] 
+[INFO] --- help:3.4.0:system (default-cli) @ course-evaluation-system-app ---
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugin-tools/maven-plugin-tools-generators/3.7.0/maven-plugin-tools-generators-3.7.0.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugin-tools/maven-plugin-tools-generators/3.7.0/maven-plugin-tools-generators-3.7.0.pom (3.8 kB at 5.2 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugin-tools/maven-plugin-tools/3.7.0/maven-plugin-tools-3.7.0.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugin-tools/maven-plugin-tools/3.7.0/maven-plugin-tools-3.7.0.pom (17 kB at 39 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/jsoup/jsoup/1.15.3/jsoup-1.15.3.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/jsoup/jsoup/1.15.3/jsoup-1.15.3.pom (13 kB at 12 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-interactivity-api/1.1/plexus-interactivity-api-1.1.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-interactivity-api/1.1/plexus-interactivity-api-1.1.pom (823 B at 955 B/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-interactivity/1.1/plexus-interactivity-1.1.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-interactivity/1.1/plexus-interactivity-1.1.pom (1.7 kB at 2.9 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-components/6.5/plexus-components-6.5.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-components/6.5/plexus-components-6.5.pom (2.7 kB at 664 B/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/thoughtworks/xstream/xstream/1.4.20/xstream-1.4.20.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/thoughtworks/xstream/xstream/1.4.20/xstream-1.4.20.pom (25 kB at 34 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/thoughtworks/xstream/xstream-parent/1.4.20/xstream-parent-1.4.20.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/thoughtworks/xstream/xstream-parent/1.4.20/xstream-parent-1.4.20.pom (44 kB at 84 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/io/github/x-stream/mxparser/1.2.2/mxparser-1.2.2.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/io/github/x-stream/mxparser/1.2.2/mxparser-1.2.2.pom (24 kB at 47 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/xmlpull/xmlpull/1.1.3.1/xmlpull-1.1.3.1.pom
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/xmlpull/xmlpull/1.1.3.1/xmlpull-1.1.3.1.pom (386 B at 770 B/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugin-tools/maven-plugin-tools-generators/3.7.0/maven-plugin-tools-generators-3.7.0.jar
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/jsoup/jsoup/1.15.3/jsoup-1.15.3.jar
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/reporting/maven-reporting-api/3.1.1/maven-reporting-api-3.1.1.jar
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-interactivity-api/1.1/plexus-interactivity-api-1.1.jar
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/com/thoughtworks/xstream/xstream/1.4.20/xstream-1.4.20.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/plugin-tools/maven-plugin-tools-generators/3.7.0/maven-plugin-tools-generators-3.7.0.jar (54 kB at 69 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/io/github/x-stream/mxparser/1.2.2/mxparser-1.2.2.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-interactivity-api/1.1/plexus-interactivity-api-1.1.jar (9.4 kB at 9.1 kB/s)
+[INFO] Downloading from central: https://repo.maven.apache.org/maven2/xmlpull/xmlpull/1.1.3.1/xmlpull-1.1.3.1.jar
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/reporting/maven-reporting-api/3.1.1/maven-reporting-api-3.1.1.jar (11 kB at 10 kB/s)
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/io/github/x-stream/mxparser/1.2.2/mxparser-1.2.2.jar (30 kB at 25 kB/s)
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/xmlpull/xmlpull/1.1.3.1/xmlpull-1.1.3.1.jar (7.2 kB at 5.4 kB/s)
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/org/jsoup/jsoup/1.15.3/jsoup-1.15.3.jar (438 kB at 192 kB/s)
+[INFO] Downloaded from central: https://repo.maven.apache.org/maven2/com/thoughtworks/xstream/xstream/1.4.20/xstream-1.4.20.jar (645 kB at 259 kB/s)
+[INFO] 
+===============================================================================
+========================= Platform Properties Details =========================
+===============================================================================
+
+===============================================================================
+System Properties
+===============================================================================
+
+java.specification.version=21
+sun.jnu.encoding=UTF-8
+java.class.path=/usr/share/maven/boot/plexus-classworlds-2.x.jar
+java.vm.vendor=Debian
+sun.arch.data.model=64
+java.vendor.url=https://tracker.debian.org/openjdk-21
+user.timezone=Africa/Cairo
+maven.conf=/usr/share/maven/conf
+java.vm.specification.version=21
+os.name=Linux
+sun.java.launcher=SUN_STANDARD
+user.country=US
+sun.boot.library.path=/usr/lib/jvm/java-21-openjdk-amd64/lib
+sun.java.command=org.codehaus.plexus.classworlds.launcher.Launcher help:system -l help.log
+guice_custom_class_loading=CHILD
+jdk.debug=release
+maven.home=/usr/share/maven
+sun.cpu.endian=little
+user.home=/home/ps
+user.language=en
+jansi.mode=strip
+java.specification.vendor=Oracle Corporation
+java.version.date=2026-01-20
+java.home=/usr/lib/jvm/java-21-openjdk-amd64
+file.separator=/
+java.vm.compressedOopsMode=32-bit
+line.separator=
+
+java.vm.specification.vendor=Oracle Corporation
+java.specification.name=Java Platform API Specification
+sun.management.compiler=HotSpot 64-Bit Tiered Compilers
+java.runtime.version=21.0.10-ea+4-Debian-1
+user.name=ps
+stdout.encoding=UTF-8
+path.separator=:
+os.version=6.17.10+kali-amd64
+java.runtime.name=OpenJDK Runtime Environment
+file.encoding=UTF-8
+guice.disable.misplaced.annotation.check=true
+java.vm.name=OpenJDK 64-Bit Server VM
+java.vendor.url.bug=https://bugs.debian.org/openjdk-21
+java.io.tmpdir=/tmp
+java.version=21.0.10-ea
+user.dir=/home/ps/Documents/JAVA-BACKEND/Course-evaluation-system-app
+os.arch=amd64
+maven.multiModuleProjectDirectory=/home/ps/Documents/JAVA-BACKEND/Course-evaluation-system-app
+java.vm.specification.name=Java Virtual Machine Specification
+native.encoding=UTF-8
+java.library.path=/usr/java/packages/lib:/usr/lib/x86_64-linux-gnu/jni:/lib/x86_64-linux-gnu:/usr/lib/x86_64-linux-gnu:/usr/lib/jni:/lib:/usr/lib
+java.vm.info=mixed mode, sharing
+stderr.encoding=UTF-8
+java.vendor=Debian
+java.vm.version=21.0.10-ea+4-Debian-1
+classworlds.conf=/usr/share/maven/bin/m2.conf
+sun.io.unicode.encoding=UnicodeLittle
+library.jansi.path=/usr/share/maven/lib/jansi-native
+java.class.version=65.0
+
+===============================================================================
+Environment Variables
+===============================================================================
+
+PATH=/home/ps/.local/bin:/usr/local/sbin:/usr/sbin:/sbin:/usr/local/bin:/usr/bin:/bin:/usr/local/games:/usr/games:/snap/bin:/home/ps/.dotnet/tools:/home/ps/.local/share/JetBrains/Toolbox/scripts:/home/ps/.local/share/JetBrains/Toolbox/scripts:/home/ps/.antigravity/extensions/vscjava.vscode-java-debug-0.58.5-universal/bundled/scripts/noConfigScripts
+NMAP_PRIVILEGED=
+XAUTHORITY=/run/user/1000/xauth_RNJjlZ
+INVOCATION_ID=4b2578e946be4812bcbaf85801c346e9
+ZDOTDIR=/home/ps
+XDG_DATA_DIRS=/home/ps/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share:/usr/share:/var/lib/snapd/desktop
+LESS_TERMCAP_se=[0m
+DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus
+LESS_TERMCAP_so=[01;33m
+VSCODE_GIT_IPC_HANDLE=/run/user/1000/vscode-git-41de750465.sock
+VSCODE_PYTHON_AUTOACTIVATE_GUARD=1
+XDG_CURRENT_DESKTOP=KDE
+JOURNAL_STREAM=9:312193
+VSCODE_INJECTION=1
+COLORTERM=truecolor
+MANAGERPIDFDID=1244
+SESSION_MANAGER=local/ps:@/tmp/.ICE-unix/1499,unix/ps:/tmp/.ICE-unix/1499
+LOGNAME=ps
+VSCODE_GIT_ASKPASS_NODE=/usr/share/antigravity/antigravity
+TERM_PROGRAM_VERSION=1.107.0
+PAM_KWALLET5_LOGIN=/run/user/1000/kwallet5.socket
+MANAGERPID=1243
+PWD=/home/ps/Documents/JAVA-BACKEND/Course-evaluation-system-app
+_JAVA_AWT_WM_NONREPARENTING=1
+GIT_ASKPASS=/usr/share/antigravity/resources/app/extensions/git/dist/askpass.sh
+KDE_SESSION_VERSION=6
+XKB_DEFAULT_MODEL=pc105
+SHELL=/usr/bin/zsh
+CHROME_DESKTOP=antigravity.desktop
+PAGER=cat
+OLDPWD=/home/ps/Documents/JAVA-BACKEND/Course-evaluation-system-app
+KDE_FULL_SESSION=true
+POWERSHELL_UPDATECHECK=Off
+XDG_SESSION_PATH=/org/freedesktop/DisplayManager/Session1
+SYSTEMD_EXEC_PID=19815
+LS_COLORS=rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.7z=01;31:*.ace=01;31:*.alz=01;31:*.apk=01;31:*.arc=01;31:*.arj=01;31:*.bz=01;31:*.bz2=01;31:*.cab=01;31:*.cpio=01;31:*.crate=01;31:*.deb=01;31:*.drpm=01;31:*.dwm=01;31:*.dz=01;31:*.ear=01;31:*.egg=01;31:*.esd=01;31:*.gz=01;31:*.jar=01;31:*.lha=01;31:*.lrz=01;31:*.lz=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.lzo=01;31:*.pyz=01;31:*.rar=01;31:*.rpm=01;31:*.rz=01;31:*.sar=01;31:*.swm=01;31:*.t7z=01;31:*.tar=01;31:*.taz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tgz=01;31:*.tlz=01;31:*.txz=01;31:*.tz=01;31:*.tzo=01;31:*.tzst=01;31:*.udeb=01;31:*.war=01;31:*.whl=01;31:*.wim=01;31:*.xz=01;31:*.z=01;31:*.zip=01;31:*.zoo=01;31:*.zst=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.jxl=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90::ow=30;44:
+XDG_SESSION_DESKTOP=KDE
+SHLVL=1
+LESS_TERMCAP_md=[1;36m
+LESS_TERMCAP_me=[0m
+KDE_APPLICATIONS_AS_SCOPE=1
+MEMORY_PRESSURE_WRITE=c29tZSAyMDAwMDAgMjAwMDAwMAA=
+LESS_TERMCAP_mb=[1;31m
+ICEAUTHORITY=/run/user/1000/iceauth_zMXCRs
+MEMORY_PRESSURE_WATCH=/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/plasma-plasmashell.service/memory.pressure
+KDE_SESSION_UID=1000
+LESS_TERMCAP_us=[1;32m
+TERM=xterm-256color
+XDG_CONFIG_DIRS=/home/ps/.config/kdedefaults:/etc/xdg:/usr/share/desktop-base/kf5-settings
+XDG_SEAT_PATH=/org/freedesktop/DisplayManager/Seat0
+LANG=en_US.UTF-8
+XDG_SESSION_ID=4
+XDG_SESSION_TYPE=wayland
+VSCODE_GIT_ASKPASS_MAIN=/usr/share/antigravity/resources/app/extensions/git/dist/askpass-main.js
+DISPLAY=:1
+WAYLAND_DISPLAY=wayland-0
+FC_FONTATIONS=1
+LESS_TERMCAP_ue=[0m
+GTK_RC_FILES=/etc/gtk/gtkrc:/home/ps/.gtkrc:/home/ps/.config/gtkrc
+VSCODE_GIT_ASKPASS_EXTRA_ARGS=
+XKB_DEFAULT_LAYOUT=us
+MAVEN_CMD_LINE_ARGS= help:system -l help.log
+XDG_SESSION_CLASS=user
+_=/usr/bin/mvn
+ANTIGRAVITY_CLI_ALIAS=agy
+VSCODE_JDWP_ADAPTER_ENDPOINTS=/home/ps/.antigravity/extensions/vscjava.vscode-java-debug-0.58.5-universal/.noConfigDebugAdapterEndpoints/endpoint-f230a828ad691f96.txt
+TERM_PROGRAM=vscode
+GDK_BACKEND=wayland
+USER_ZDOTDIR=/home/ps
+MAVEN_PROJECTBASEDIR=/home/ps/Documents/JAVA-BACKEND/Course-evaluation-system-app
+GPG_AGENT_INFO=/run/user/1000/gnupg/S.gpg-agent:0:1
+DESKTOP_SESSION=plasma
+USER=ps
+XDG_MENU_PREFIX=plasma-
+GTK2_RC_FILES=/etc/gtk-2.0/gtkrc:/home/ps/.gtkrc-2.0:/home/ps/.config/gtkrc-2.0
+QT_ACCESSIBILITY=1
+XDG_SEAT=seat0
+SSH_AUTH_SOCK=/run/user/1000/gcr/ssh
+DOTNET_CLI_TELEMETRY_OPTOUT=1
+QT_WAYLAND_RECONNECT=1
+POWERSHELL_TELEMETRY_OPTOUT=1
+COMMAND_NOT_FOUND_INSTALL_PROMPT=1
+XDG_VTNR=1
+ANTIGRAVITY_AGENT=1
+XDG_RUNTIME_DIR=/run/user/1000
+HOME=/home/ps
+VSCODE_JAVA_EXEC=/usr/lib/jvm/java-21-openjdk-amd64/bin/java
+
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  01:02 min
+[INFO] Finished at: 2026-03-18T10:19:42+02:00
+[INFO] ------------------------------------------------------------------------

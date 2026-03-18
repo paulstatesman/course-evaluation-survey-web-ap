@@ -1,0 +1,15 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ------------< com.evaluation:course-evaluation-system-app >-------------
+[INFO] Building course-evaluation-system-app 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ war ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.3.2:clean (default-clean) @ course-evaluation-system-app ---
+[INFO] Deleting /home/ps/Documents/JAVA-BACKEND/Course-evaluation-system-app/target
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  23.745 s
+[INFO] Finished at: 2026-03-18T10:20:53+02:00
+[INFO] ------------------------------------------------------------------------
